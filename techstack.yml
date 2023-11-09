@@ -1,0 +1,29 @@
+repo_name: guibranco/FlutterComunidadeBr-vagas-fork
+report_id: 2854504d57ae19f7a29258633f44f8f8
+repo_type: Public
+timestamp: '2023-11-09T16:08:25+00:00'
+requested_by: guibranco
+provider: github
+branch: master
+detected_tools_count: 2
+tools:
+- name: Git
+  description: Fast, scalable, distributed revision control system
+  website_url: http://git-scm.com/
+  open_source: true
+  hosted_saas: false
+  category: Build, Test, Deploy
+  sub_category: Version Control System
+  image_url: https://img.stackshare.io/service/1046/git.png
+  detection_source: Repo Metadata
+- name: GitHub Actions
+  description: Automate your workflow from idea to production
+  website_url: https://github.com/features/actions
+  open_source: false
+  hosted_saas: true
+  category: Build, Test, Deploy
+  sub_category: Continuous Integration
+  image_url: https://img.stackshare.io/service/11563/actions.png
+  detection_source: ".github/workflows/stale-issue.yml"
+  last_updated_by: Guilherme Branco Stracini
+  last_updated_on: 2023-01-06 07:10:44.000000000 Z
