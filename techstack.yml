@@ -1,7 +1,7 @@
 repo_name: guibranco/FlutterComunidadeBr-vagas-fork
-report_id: 2854504d57ae19f7a29258633f44f8f8
+report_id: e6f3c492757fa2e9486bb06aeef14258
 repo_type: Public
-timestamp: '2023-11-09T16:08:25+00:00'
+timestamp: '2023-12-14T09:37:56+00:00'
 requested_by: guibranco
 provider: github
 branch: master
@@ -24,6 +24,6 @@ tools:
   category: Build, Test, Deploy
   sub_category: Continuous Integration
   image_url: https://img.stackshare.io/service/11563/actions.png
-  detection_source: ".github/workflows/stale-issue.yml"
+  detection_source: ".github/workflows/label-issue.yml"
   last_updated_by: Guilherme Branco Stracini
   last_updated_on: 2023-01-06 07:10:44.000000000 Z
