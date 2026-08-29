@@ -4,6 +4,8 @@ Espaço para a divulgação de vagas para desenvolvedores Flutter, utilizando is
 
 Vagas disponíveis no link: https://github.com/fluttercomunidadebr/vagas/issues
 
+Você também pode [pesquisar e filtrar as vagas da Flutter Comunidade BR no openings.dev](https://openings.dev/communities/FlutterComunidadeBR/vagas). Cada resultado continua levando à issue original neste repositório.
+
 ### Cadastrando uma vaga
 
 Crie uma **issue** no link: https://github.com/fluttercomunidadebr/vagas/issues/new
